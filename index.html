@@ -263,6 +263,20 @@
                             <h4 class="text-base font-bold text-white">BTS Gestion des Systèmes d'Information (1re année)</h4>
                             <p class="text-xs text-slate-400">IUSTE — Yaoundé, Cameroun</p>
                             <p class="text-xs text-slate-300 mt-1">Bases solides en bases de données, POO Java et administration réseau.</p>
+                            <!-- SOUS-ÉTAPE : STAGE EN ENTREPRISE -->
+                            <div class="mt-3 ml-1 pl-3.5 border-l-2 border-indigo-500/40 bg-[#090d16]/70 p-3 rounded-r-xl space-y-1">
+                                <div class="flex flex-wrap items-center justify-between gap-1">
+                                    <span class="text-[11px] font-mono text-indigo-400 font-semibold">
+                                        <i class="fa-solid fa-briefcase mr-1"></i> Stage · Avril 2025 – Juillet 2025
+                                    </span>
+                                </div>
+                                <h5 class="text-xs font-bold text-white">Stagiaire Polyvalent SI : Développement & Infrastructure</h5>
+                                <p class="text-[11px] text-slate-400">ASH Empire — Yaoundé, Cameroun</p>
+                                <ul class="text-[11px] text-slate-300 space-y-1 pt-1 list-disc list-inside">
+                                    <li>Développement d'applications logicielles et administration de l'infrastructure réseau.</li>
+                                    <li>Modélisation de l'architecture réseau, configuration d'équipements sous Linux et déploiement intégral du parc informatique.</li>
+                                </ul>
+                            </div>
                         </div>
 
                         <!-- Baccalauréat -->
@@ -300,7 +314,7 @@
                 <p class="text-slate-400 text-sm font-mono">Cliquez sur une image pour l'agrandir ou sur "Détails du projet" pour en savoir plus.</p>
             </div>
 
-            <!-- 1. BARRE DE FILTRES (PLACÉE AU-DESSUS DE LA GRILLE, PAS DEDANS) -->
+            <!-- 1. BARRE DE FILTRES UNIVERSELS -->
             <div class="flex flex-wrap items-center gap-2 border-b border-slate-800 pb-4">
                 <span class="text-xs font-mono text-slate-400 mr-2 flex items-center gap-1.5">
                     <i class="fa-solid fa-filter text-indigo-400"></i> Filtrer :
@@ -309,14 +323,14 @@
                 <button onclick="filterProjects('all')" data-filter="all" class="project-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 text-white border border-indigo-500 shadow-md transition-all cursor-pointer">
                     Tous
                 </button>
-                <button onclick="filterProjects('Web / SPA')" data-filter="Web / SPA" class="project-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-[#111726] text-slate-400 border border-slate-800 hover:text-white hover:border-indigo-500 transition-all cursor-pointer">
-                    Web / SPA
+                <button onclick="filterProjects('Développement Logiciel & Web')" data-filter="Développement Logiciel & Web" class="project-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-[#111726] text-slate-400 border border-slate-800 hover:text-white hover:border-indigo-500 transition-all cursor-pointer">
+                    Développement Logiciel & Web
                 </button>
-                <button onclick="filterProjects('POO')" data-filter="POO" class="project-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-[#111726] text-slate-400 border border-slate-800 hover:text-white hover:border-indigo-500 transition-all cursor-pointer">
-                    POO
+                <button onclick="filterProjects('Data & IA')" data-filter="Data & IA" class="project-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-[#111726] text-slate-400 border border-slate-800 hover:text-white hover:border-indigo-500 transition-all cursor-pointer">
+                    Data & IA
                 </button>
-                <button onclick="filterProjects('Infrastructures')" data-filter="Infrastructures" class="project-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-[#111726] text-slate-400 border border-slate-800 hover:text-white hover:border-indigo-500 transition-all cursor-pointer">
-                    Infrastructures
+                <button onclick="filterProjects('Systèmes, Réseaux & Sécurité')" data-filter="Systèmes, Réseaux & Sécurité" class="project-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-[#111726] text-slate-400 border border-slate-800 hover:text-white hover:border-indigo-500 transition-all cursor-pointer">
+                    Systèmes, Réseaux & Sécurité
                 </button>
             </div>
 
@@ -562,7 +576,8 @@
             {
                 id: 1,
                 title: "Portfolio Web Interactif",
-                category: "Web / SPA",
+                category: "Développement Logiciel & Web",
+                badgeText: "Web/SPA",
                 badgeColor: "bg-indigo-600/90",
                 image: "projet1.jpg",
                 shortDesc: "Single Page Application personnalisée en thème sombre avec navigation JavaScript fluide et design responsive.",
@@ -580,21 +595,24 @@
             },
             {
                 id: 2,
-                title: "Gestionnaire de Données POO",
-                category: "POO",
+                title: "Qualité air Clair Data",
+                category: "DATA & IA",
+                badgeText: "Database",
                 badgeColor: "bg-purple-600/90",
                 image: "projet2.jpg",
-                shortDesc: "Application de gestion orientée objet développée en Java avec persistance de données et gestion d'inventaire.",
-                fullDesc: "Application de gestion développée en Java orientée objet. Le projet visait à automatiser la manipulation et la structuration de données métiers avec enregistrement et lecture de données.",
-                context: "Projet Académique / BTS GSI (2024 - 2025)",
+                shortDesc: "Conception et réalisation d'une base de données relationnelle sous MySQL pour centraliser et exploiter les données de qualité de l'air en France.",
+                fullDesc: "Projet académique réalisé en groupe à CESI. L'objectif était de concevoir une solution de gestion centralisée des données environnementales issues de capteurs répartis sur le territoire français. Le projet couvre l'analyse des besoins, la modélisation des données, l'implémentation sous MySQL, le peuplement de la base et le développement de requêtes SQL. J'ai principalement pris en charge la modélisation, le développement des requêtes et le peuplement de la base de données.",
+                context: "Projet Académique / CPI A1 (2025 - 2026)",
                 features: [
-                    "Conception des classes selon les principes de la POO (Encapsulation, Héritage)",
-                    "Gestion de l'inventaire et requêtage de base de données MySQL",
-                    "Interface claire avec gestion de la saisie et contrôle d'erreurs"
+                    "Analyse du cahier des charges et conception des modèles MCD, MLD et MPD",
+                    "Conception d'une base de données relationnelle normalisée en troisième forme normale (3FN)",
+                    "Création et peuplement de 14 tables relationnelles sous MySQL",
+                    "Développement de requêtes SQL avec jointures, agrégations et sous-requêtes",
+                    "Gestion des utilisateurs, des permissions et des contraintes d'intégrité"
                 ],
-                tech: ["Java", "POO", "MySQL", "NetBeans IDE"],
-                githubUrl: null,
-                githubAvailable: false
+                tech: ["SQL", "MySQL", "MySQL Workbench", "Looping MCD"],
+                githubUrl: "https://github.com/Christ-CHOUMELE/Qualite-air-cleardata",
+                githubAvailable: true
             },
             {
                 id: 3,
@@ -604,7 +622,7 @@
                 image: "projet3.jpg",
                 shortDesc: "Architecture d'entreprise avec routage dynamique, création de VLANs sécurisés et plan d'adressage IP.",
                 fullDesc: "Conception et simulation de l'infrastructure réseau d'une entreprise multi-sites sur Cisco Packet Tracer. Calcul et découpage d'adressage IP (VLSM) et mise en place d'une politique de sécurité par VLANs.",
-                context: "Projet d'Infrastructure Réseau CESI Lyon (2025)",
+                context: "Projet d'Infrastructure Réseau Stage polyvalent SI : Développement & infrastructure (juin 2025)",
                 features: [
                     "Découpage et plan d'adressage IPv4 optimisé (Subnetting / VLSM)",
                     "Configuration des commutateurs (VLANs, Trunking 802.1Q)",
