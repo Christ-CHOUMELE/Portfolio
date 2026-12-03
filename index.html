@@ -244,46 +244,52 @@
                         <i class="fa-solid fa-graduation-cap text-indigo-400"></i> Parcours Académique
                     </h3>
 
-                    <!-- Ligne du temps -->
-                    <div class="space-y-6 relative pl-6 border-l-2 border-slate-800">
+                    <!-- Ligne du temps interactive -->
+                    <div class="space-y-4 relative pl-6 border-l-2 border-slate-800">
                         
-                        <!-- CESI -->
-                        <div class="relative">
-                            <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-indigo-500 border-4 border-[#111726]"></span>
+                        <!-- 1. CESI (Étape actuelle) -->
+                        <div class="relative group p-3 -ml-3 rounded-xl border border-transparent hover:border-indigo-500/40 hover:bg-indigo-500/5 transition-all duration-200 cursor-default">
+                            <span class="absolute -left-[23px] top-4 w-4 h-4 rounded-full bg-indigo-500 border-4 border-[#111726] group-hover:scale-125 group-hover:shadow-[0_0_10px_rgba(99,102,241,0.8)] transition-all"></span>
                             <span class="text-xs font-mono text-indigo-400">Sept. 2025 – Présent</span>
-                            <h4 class="text-base font-bold text-white">Cycle Préparatoire Intégré Informatique (2ᵉ année)</h4>
+                            <h4 class="text-base font-bold text-white group-hover:text-indigo-300 transition-colors">Cycle Préparatoire Intégré Informatique (2ᵉ année)</h4>
                             <p class="text-xs text-slate-400">CESI École d'Ingénieurs — Villeurbanne / Lyon</p>
                             <p class="text-xs text-slate-300 mt-1">Développement de l'esprit d'analyse, résolution de problèmes et projets en équipe.</p>
                         </div>
 
-                        <!-- BTS GSI -->
-                        <div class="relative">
-                            <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#111726]"></span>
-                            <span class="text-xs font-mono text-slate-400">Sept. 2024 – Juil. 2025</span>
-                            <h4 class="text-base font-bold text-white">BTS Gestion des Systèmes d'Information (1re année)</h4>
-                            <p class="text-xs text-slate-400">IUSTE — Yaoundé, Cameroun</p>
-                            <p class="text-xs text-slate-300 mt-1">Bases solides en bases de données, POO Java et administration réseau.</p>
-                            <!-- SOUS-ÉTAPE : STAGE EN ENTREPRISE -->
-                            <div class="mt-3 ml-1 pl-3.5 border-l-2 border-indigo-500/40 bg-[#090d16]/70 p-3 rounded-r-xl space-y-1">
+                        <!-- 2. CONTENEUR GLOBAL BTS + STAGE (group/bts) -->
+                        <div class="relative group/bts">
+                            
+                            <!-- Sous-bloc A : BTS GSI (S'allume au survol du BTS, mais s'éteint si on descend sur le Stage grâce à has-[.stage-box:hover]) -->
+                            <div class="relative p-3 -ml-3 rounded-xl border border-transparent group-hover/bts:border-indigo-500/40 group-hover/bts:bg-slate-800/40 has-[~.stage-box:hover]:border-transparent has-[~.stage-box:hover]:bg-transparent transition-all duration-200 cursor-default">
+                                <span class="absolute -left-[23px] top-4 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#111726] group-hover/bts:bg-indigo-400 group-hover/bts:scale-125 transition-all"></span>
+                                <span class="text-xs font-mono text-slate-400 group-hover/bts:text-indigo-400 transition-colors">Sept. 2024 – Juil. 2025</span>
+                                <h4 class="text-base font-bold text-white group-hover/bts:text-indigo-300 transition-colors">BTS Gestion des Systèmes d'Information (1re année validée)</h4>
+                                <p class="text-xs text-slate-400">IUSTE — Yaoundé, Cameroun | Réorientation en Cycle Ingénieur</p>
+                                <p class="text-xs text-slate-300 mt-1">Bases solides en bases de données, POO Java et administration réseau.</p>
+                            </div>
+
+                            <!-- Sous-bloc B : STAGE (S'illumine quand on survole le BTS OU quand on le survole lui-même) -->
+                            <div class="stage-box mt-2 ml-1 pl-3.5 pr-3 py-3 border-l-2 border-indigo-500/40 group-hover/bts:border-indigo-400 hover:!border-indigo-300 bg-[#090d16]/70 group-hover/bts:bg-indigo-500/10 hover:!bg-indigo-500/15 rounded-r-xl space-y-1 transition-all duration-200 group/stage cursor-default">
                                 <div class="flex flex-wrap items-center justify-between gap-1">
-                                    <span class="text-[11px] font-mono text-indigo-400 font-semibold">
+                                    <span class="text-[11px] font-mono text-indigo-400 font-semibold group-hover/bts:text-indigo-300 transition-colors">
                                         <i class="fa-solid fa-briefcase mr-1"></i> Stage · Avril 2025 – Juillet 2025
                                     </span>
                                 </div>
-                                <h5 class="text-xs font-bold text-white">Stagiaire Polyvalent SI : Développement & Infrastructure</h5>
+                                <h5 class="text-xs font-bold text-white group-hover/bts:text-indigo-200 transition-colors">Stagiaire Polyvalent SI : Développement & Infrastructure</h5>
                                 <p class="text-[11px] text-slate-400">ASH Empire — Yaoundé, Cameroun</p>
                                 <ul class="text-[11px] text-slate-300 space-y-1 pt-1 list-disc list-inside">
                                     <li>Développement d'applications logicielles et administration de l'infrastructure réseau.</li>
                                     <li>Modélisation de l'architecture réseau, configuration d'équipements sous Linux et déploiement intégral du parc informatique.</li>
                                 </ul>
                             </div>
+
                         </div>
 
-                        <!-- Baccalauréat -->
-                        <div class="relative">
-                            <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#111726]"></span>
-                            <span class="text-xs font-mono text-slate-400">Juin 2024</span>
-                            <h4 class="text-base font-bold text-white">Baccalauréat Mathématiques & Physique</h4>
+                        <!-- 3. BACCALAURÉAT -->
+                        <div class="relative group p-3 -ml-3 rounded-xl border border-transparent hover:border-indigo-500/40 hover:bg-slate-800/40 transition-all duration-200 cursor-default">
+                            <span class="absolute -left-[23px] top-4 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#111726] group-hover:bg-indigo-400 group-hover:scale-125 transition-all"></span>
+                            <span class="text-xs font-mono text-slate-400 group-hover:text-indigo-400 transition-colors">Juin 2024</span>
+                            <h4 class="text-base font-bold text-white group-hover:text-indigo-300 transition-colors">Baccalauréat Mathématiques & Physique</h4>
                             <p class="text-xs text-slate-400">Mention Bien — Lycée de Bansoa-Mbri</p>
                         </div>
 
