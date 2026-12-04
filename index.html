@@ -27,46 +27,203 @@
             }
         }
     </script>
+    <!--===================================================================-->
+    <!-- THÈME CLAIR CRÈME / IVOIRE (Actif quand .dark est retiré de <html>)-->
+    <!--=================================================================== -->
+    <style>
+        html:not(.dark) body {
+            background-color: #FAF6EE !important; /* Fond crème chaud (échantillon 3) */
+            color: #141B2D !important;            /* Texte bleu nuit profond */
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        /* Lisibilité du menu déroulant (select) selon le thème */
+        html.dark select,
+        html.dark select option {
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+        html:not(.dark) select,
+        html:not(.dark) select option {
+            background-color: #FFFDF9 !important;
+            color: #141B2D !important;
+        }
+        html:not(.dark) select:invalid {
+            color: #64748b !important;
+        }
+
+        /* Barre de navigation, menu mobile et pied de page */
+        html:not(.dark) nav,
+        html:not(.dark) footer,
+        html:not(.dark) #mobile-menu {
+            background-color: rgba(250, 246, 238, 0.92) !important;
+            border-color: #E5DEC9 !important;
+        }
+
+        /* Cartes principales et conteneurs (Blanc ivoire lumineux - échantillon 2) */
+        html:not(.dark) .bg-\[\#111726\],
+        html:not(.dark) .bg-\[\#111726\]\/80,
+        html:not(.dark) .bg-slate-900,
+        html:not(.dark) .bg-slate-900\/90 {
+            background-color: #FFFDF9 !important;
+            border-color: #E2D9C5 !important;
+            box-shadow: 0 4px 14px rgba(20, 27, 45, 0.05);
+        }
+
+        /* Sous-blocs internes, tags techniques et encart Stage */
+        html:not(.dark) .bg-\[\#090d16\],
+        html:not(.dark) .bg-\[\#090d16\]\/70,
+        html:not(.dark) .bg-slate-800,
+        html:not(.dark) .bg-slate-800\/60 {
+            background-color: #F4EFE4 !important;
+            border-color: #DDD3BD !important;
+            color: #1E293B !important;
+        }
+
+        /* Bordures et séparateurs */
+        html:not(.dark) .border-slate-800,
+        html:not(.dark) .border-slate-800\/80,
+        html:not(.dark) .border-slate-800\/60,
+        html:not(.dark) .border-slate-700 {
+            border-color: #E2D9C5 !important;
+        }
+
+        /* Hiérarchie des textes */
+        html:not(.dark) .text-white {
+            color: #141B2D !important;
+        }
+        html:not(.dark) .text-slate-200,
+        html:not(.dark) .text-slate-300 {
+            color: #2D3748 !important;
+        }
+        html:not(.dark) .text-slate-400,
+        html:not(.dark) .text-slate-500 {
+            color: #5A6577 !important;
+        }
+
+        /* Dégradé du nom sur l'accueil adapté au fond clair */
+        html:not(.dark) h1 span.bg-clip-text {
+            background-image: linear-gradient(to right, #4338ca, #6366f1, #312e81) !important;
+        }
+
+        /* Pastilles de la frise chronologique */
+        html:not(.dark) .border-\[\#111726\] {
+            border-color: #FFFDF9 !important;
+        }
+
+        /* Conserver le texte blanc pur sur les boutons actifs et badges colorés */
+        html:not(.dark) .bg-indigo-600,
+        html:not(.dark) .bg-indigo-600 span,
+        html:not(.dark) .bg-indigo-600 i,
+        html:not(.dark) .bg-indigo-600\/90,
+        html:not(.dark) .bg-purple-600\/90,
+        html:not(.dark) .bg-emerald-600\/90 {
+            color: #ffffff !important;
+        }
+
+        /* Restaurer l'éclairage coloré des bordures au survol en mode crème */
+        html:not(.dark) .hover\:border-indigo-500\/40:hover,
+        html:not(.dark) .hover\:border-indigo-500\/50:hover {
+            border-color: rgba(99, 102, 241, 0.55) !important;
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.08) !important;
+        }
+        html:not(.dark) .hover\:border-purple-500\/40:hover {
+            border-color: rgba(168, 85, 247, 0.55) !important;
+            box-shadow: 0 6px 20px rgba(168, 85, 247, 0.08) !important;
+        }
+        html:not(.dark) .hover\:border-teal-500\/40:hover {
+            border-color: rgba(20, 184, 166, 0.55) !important;
+            box-shadow: 0 6px 20px rgba(20, 184, 166, 0.08) !important;
+        }
+        html:not(.dark) .hover\:border-emerald-500\/40:hover {
+            border-color: rgba(16, 185, 129, 0.55) !important;
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.08) !important;
+        }
+
+        /* =====================================================================
+        RESTAURATION GLOBALE DES EFFETS DE SURVOL (HOVER) EN MODE CRÈME
+        ===================================================================== */
+
+        /* 1. Boutons d'action (Accueil, Filtres Projets, Thème, Retour) */
+        html:not(.dark) .hover\:border-indigo-500:hover,
+        html:not(.dark) .hover\:border-indigo-500\/40:hover,
+        html:not(.dark) .hover\:border-indigo-500\/50:hover {
+            border-color: #4f46e5 !important;
+            box-shadow: 0 6px 18px rgba(79, 70, 229, 0.12) !important;
+        }
+
+        html:not(.dark) .hover\:text-indigo-400:hover {
+            color: #4f46e5 !important;
+        }
+
+        /* 2. Onglets inactifs de la barre de navigation et filtres au survol */
+        html:not(.dark) nav .nav-btn:not(.bg-indigo-600):hover,
+        html:not(.dark) .hover\:text-white:hover {
+            color: #4f46e5 !important;
+            background-color: rgba(79, 70, 229, 0.08) !important;
+        }
+
+        /* 3. Titres des cartes de projets au survol de la carte (.group:hover) */
+        html:not(.dark) .group:hover .group-hover\:text-indigo-400 {
+            color: #4f46e5 !important;
+        }
+
+        /* 4. Boutons secondaires dans les cartes de projets (Code GitHub, Détails) */
+        html:not(.dark) .hover\:bg-slate-700:hover,
+        html:not(.dark) .hover\:bg-slate-800:hover {
+            background-color: #E8E0CE !important;
+            color: #141B2D !important;
+        }
+    </style>
 </head>
 <body class="bg-[#090d16] text-slate-200 font-sans antialiased min-h-screen flex flex-col justify-between">
 
     <!-- ================================================================= -->
-    <!-- HEADER & BARRE DE NAVIGATION FIXE (AVEC MENU BURGER MOBILE)       -->
+    <!-- HEADER & BARRE DE NAVIGATION FIXE (RESPONSIVE SANS CHEVAUCHEMENT) -->
     <!-- ================================================================= -->
     <nav class="fixed top-0 left-0 w-full z-50 bg-[#090d16]/80 backdrop-blur-md border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
             
-            <!-- Logo & Nom -->
-            <a href="#" class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-indigo-400 flex items-center justify-center text-white font-extrabold text-xl shadow-lg shadow-indigo-500/20">
+            <!-- Logo & Nom (Ne s'écrase jamais sur plusieurs lignes) -->
+            <a href="#" class="flex items-center gap-3 shrink-0">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-indigo-400 flex items-center justify-center text-white font-extrabold text-xl shadow-lg shadow-indigo-500/20 shrink-0">
                     C
                 </div>
                 <div class="flex flex-col">
-                    <span class="font-bold text-white tracking-tight text-lg">Christ <span class="text-indigo-400">CHOUMELE</span></span>
-                    <span class="text-xs text-slate-400 font-mono">Élève-Ingénieur Informatique @ CESI</span>
+                    <span class="font-bold text-white tracking-tight text-base sm:text-lg whitespace-nowrap">
+                        Christ <span class="text-indigo-400">CHOUMELE</span>
+                    </span>
+                    <span class="text-[11px] sm:text-xs text-slate-400 font-mono whitespace-nowrap">
+                        Élève-Ingénieur Informatique @ CESI
+                    </span>
                 </div>
             </a>
 
-            <!-- Liens Navigation Desktop (Masqués sur mobile) -->
-            <div class="hidden md:flex items-center gap-1 bg-[#111726]/80 p-1.5 rounded-2xl border border-slate-800 text-sm">
-                <button onclick="switchTab('home')" id="nav-home" class="nav-btn px-4 py-2 rounded-xl bg-indigo-600 text-white font-medium shadow-md">Accueil</button>
-                <button onclick="switchTab('about')" id="nav-about" class="nav-btn px-4 py-2 rounded-xl text-slate-400 hover:text-white transition">À Propos</button>
-                <button onclick="switchTab('projects')" id="nav-projects" class="nav-btn px-4 py-2 rounded-xl text-slate-400 hover:text-white transition">Projets</button>
-                <button onclick="switchTab('skills')" id="nav-skills" class="nav-btn px-4 py-2 rounded-xl text-slate-400 hover:text-white transition">Compétences</button>
-                <button onclick="switchTab('contact')" id="nav-contact" class="nav-btn px-4 py-2 rounded-xl text-slate-400 hover:text-white transition">Contact</button>
+            <!-- Liens Navigation Desktop (Affiché uniquement sur grand écran >= 1024px) -->
+            <div class="hidden lg:flex items-center gap-1 bg-[#111726]/80 p-1.5 rounded-2xl border border-slate-800 text-sm shrink-0">
+                <button onclick="switchTab('home')" id="nav-home" class="nav-btn px-4 py-2 rounded-xl bg-indigo-600 text-white font-medium shadow-md whitespace-nowrap">Accueil</button>
+                <button onclick="switchTab('about')" id="nav-about" class="nav-btn px-4 py-2 rounded-xl text-slate-400 hover:text-white transition whitespace-nowrap">À Propos</button>
+                <button onclick="switchTab('projects')" id="nav-projects" class="nav-btn px-4 py-2 rounded-xl text-slate-400 hover:text-white transition whitespace-nowrap">Projets</button>
+                <button onclick="switchTab('skills')" id="nav-skills" class="nav-btn px-4 py-2 rounded-xl text-slate-400 hover:text-white transition whitespace-nowrap">Compétences</button>
+                <button onclick="switchTab('contact')" id="nav-contact" class="nav-btn px-4 py-2 rounded-xl text-slate-400 hover:text-white transition whitespace-nowrap">Contact</button>
             </div>
 
-            <!-- Actions Droite : Bouton CV (Desktop) + Bouton Burger 3 Barres (Mobile) -->
-            <div class="flex items-center gap-3">
+            <!-- Actions Droite : Bouton CV + Bouton Thème + Menu Burger -->
+            <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
                 
-                <!-- Bouton Téléchargement CV -->
-                <a href="CV_Christ_CHOUMELE.pdf" download="CV_Christ_CHOUMELE.pdf" class="hidden sm:inline-flex px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium shadow-md transition items-center gap-2 text-sm">
+                <!-- Bouton Téléchargement CV (Masqué sur très petit mobile < 640px, affiché dès sm:) -->
+                <a href="CV_Christ_CHOUMELE.pdf" download="CV_Christ_CHOUMELE.pdf" class="hidden sm:inline-flex px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium shadow-md transition items-center gap-2 text-sm whitespace-nowrap shrink-0">
                     <i class="fa-solid fa-file-pdf"></i>
                     <span>Télécharger mon CV</span>
                 </a>
 
-                <!-- Bouton Burger (3 Barres) - Visible uniquement sur Mobile/Tablette -->
-                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="flex md:hidden w-11 h-11 rounded-xl bg-[#111726] border border-slate-800 text-slate-200 items-center justify-center text-xl hover:bg-slate-800 transition-all cursor-pointer">
+                <!-- Bouton Bascule Thème Clair / Sombre (Conserve ton ID existant) -->
+                <button id="theme-toggle" onclick="toggleTheme()" aria-label="Changer de thème" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#111726] border border-slate-800 text-slate-200 flex items-center justify-center text-base hover:bg-slate-800 transition-all cursor-pointer shrink-0">
+                    <i id="theme-icon" class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- Bouton Burger (3 Barres) - Visible sous 1024px (Mobile & Tablette) -->
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu" class="flex lg:hidden w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#111726] border border-slate-800 text-slate-200 items-center justify-center text-lg hover:bg-slate-800 transition-all cursor-pointer shrink-0">
                     <i class="fa-solid fa-bars"></i>
                 </button>
 
@@ -74,8 +231,8 @@
 
         </div>
 
-        <!-- MENU DÉROULANT MOBILE (S'ouvre sous la barre au clic sur les 3 barres) -->
-        <div id="mobile-menu" class="hidden md:hidden bg-[#090d16] border-b border-slate-800 px-4 py-4 space-y-2">
+        <!-- MENU DÉROULANT MOBILE / TABLETTE (Sous 1024px) -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#090d16] border-b border-slate-800 px-4 py-4 space-y-2">
             <button onclick="switchTab('home'); toggleMobileMenu()" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-slate-800/80 flex items-center gap-3">
                 <i class="fa-solid fa-house text-indigo-400"></i> Accueil
             </button>
@@ -92,6 +249,7 @@
                 <i class="fa-solid fa-paper-plane text-indigo-400"></i> Contact
             </button>
             
+            <!-- Bouton CV dans le menu déroulant sur tout petit écran (< 640px) -->
             <div class="pt-2 border-t border-slate-800/80 sm:hidden">
                 <a href="CV_Christ_CHOUMELE.pdf" download="CV_Christ_CHOUMELE.pdf" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium shadow-md transition flex items-center justify-center gap-2 text-sm">
                     <i class="fa-solid fa-file-pdf"></i>
@@ -251,31 +409,31 @@
                         <div class="relative group p-3 -ml-3 rounded-xl border border-transparent hover:border-indigo-500/40 hover:bg-indigo-500/5 transition-all duration-200 cursor-default">
                             <span class="absolute -left-[23px] top-4 w-4 h-4 rounded-full bg-indigo-500 border-4 border-[#111726] group-hover:scale-125 group-hover:shadow-[0_0_10px_rgba(99,102,241,0.8)] transition-all"></span>
                             <span class="text-xs font-mono text-indigo-400">Sept. 2025 – Présent</span>
-                            <h4 class="text-base font-bold text-white group-hover:text-indigo-300 transition-colors">Cycle Préparatoire Intégré Informatique (2ᵉ année)</h4>
+                            <h4 class="text-base font-bold text-white group-hover:text-indigo-500 transition-colors">Cycle Préparatoire Intégré Informatique (2ᵉ année)</h4>
                             <p class="text-xs text-slate-400">CESI École d'Ingénieurs — Villeurbanne / Lyon</p>
                             <p class="text-xs text-slate-300 mt-1">Développement de l'esprit d'analyse, résolution de problèmes et projets en équipe.</p>
                         </div>
 
-                        <!-- 2. CONTENEUR GLOBAL BTS + STAGE (group/bts) -->
-                        <div class="relative group/bts">
+                        <!-- 2. CONTENEUR GLOBAL BTS + STAGE -->
+                        <div class="relative">
                             
-                            <!-- Sous-bloc A : BTS GSI (S'allume au survol du BTS, mais s'éteint si on descend sur le Stage grâce à has-[.stage-box:hover]) -->
-                            <div class="relative p-3 -ml-3 rounded-xl border border-transparent group-hover/bts:border-indigo-500/40 group-hover/bts:bg-slate-800/40 has-[~.stage-box:hover]:border-transparent has-[~.stage-box:hover]:bg-transparent transition-all duration-200 cursor-default">
-                                <span class="absolute -left-[23px] top-4 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#111726] group-hover/bts:bg-indigo-400 group-hover/bts:scale-125 transition-all"></span>
-                                <span class="text-xs font-mono text-slate-400 group-hover/bts:text-indigo-400 transition-colors">Sept. 2024 – Juil. 2025</span>
-                                <h4 class="text-base font-bold text-white group-hover/bts:text-indigo-300 transition-colors">BTS Gestion des Systèmes d'Information (1re année validée)</h4>
+                            <!-- Sous-bloc A : BTS GSI (Même éclairage doux que le CESI) -->
+                            <div id="bts-card" class="relative group/bts p-3 -ml-3 rounded-xl border border-transparent hover:border-indigo-500/40 hover:bg-indigo-500/5 transition-all duration-200 cursor-default">
+                                <span class="absolute -left-[23px] top-4 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#111726] group-hover/bts:bg-indigo-500 group-hover/bts:scale-125 transition-all"></span>
+                                <span class="text-xs font-mono text-slate-400 group-hover/bts:text-indigo-500 transition-colors">Sept. 2024 – Juil. 2025</span>
+                                <h4 class="text-base font-bold text-white group-hover/bts:text-indigo-500 transition-colors">BTS Gestion des Systèmes d'Information (1re année validée)</h4>
                                 <p class="text-xs text-slate-400">IUSTE — Yaoundé, Cameroun | Réorientation en Cycle Ingénieur</p>
                                 <p class="text-xs text-slate-300 mt-1">Bases solides en bases de données, POO Java et administration réseau.</p>
                             </div>
 
-                            <!-- Sous-bloc B : STAGE (S'illumine quand on survole le BTS OU quand on le survole lui-même) -->
-                            <div class="stage-box mt-2 ml-1 pl-3.5 pr-3 py-3 border-l-2 border-indigo-500/40 group-hover/bts:border-indigo-400 hover:!border-indigo-300 bg-[#090d16]/70 group-hover/bts:bg-indigo-500/10 hover:!bg-indigo-500/15 rounded-r-xl space-y-1 transition-all duration-200 group/stage cursor-default">
+                            <!-- Sous-bloc B : STAGE (Ambre/Orange éclatant en mode clair, Indigo unifié en mode sombre) -->
+                            <div id="stage-card" class="mt-2 ml-1 pl-3.5 pr-3 py-3 border-l-2 border-amber-500/50 dark:border-indigo-500/40 hover:border-amber-500 dark:hover:border-indigo-500 bg-amber-50/70 dark:bg-[#090d16]/70 hover:bg-amber-100/90 dark:hover:bg-indigo-500/10 hover:shadow-[0_4px_20px_rgba(245,158,11,0.28)] dark:hover:shadow-none rounded-r-xl space-y-1 transition-all duration-200 group/stage cursor-default">
                                 <div class="flex flex-wrap items-center justify-between gap-1">
-                                    <span class="text-[11px] font-mono text-indigo-400 font-semibold group-hover/bts:text-indigo-300 transition-colors">
+                                    <span class="text-[11px] font-mono text-amber-600 dark:text-indigo-400 font-semibold group-hover/stage:text-amber-700 dark:group-hover/stage:text-indigo-300 transition-colors">
                                         <i class="fa-solid fa-briefcase mr-1"></i> Stage · Avril 2025 – Juillet 2025
                                     </span>
                                 </div>
-                                <h5 class="text-xs font-bold text-white group-hover/bts:text-indigo-200 transition-colors">Stagiaire Polyvalent SI : Développement & Infrastructure</h5>
+                                <h5 class="text-xs font-bold text-white group-hover/stage:text-amber-800 dark:group-hover/stage:text-indigo-400 transition-colors">Stagiaire Polyvalent SI : Développement & Infrastructure</h5>
                                 <p class="text-[11px] text-slate-400">ASH Empire — Yaoundé, Cameroun</p>
                                 <ul class="text-[11px] text-slate-300 space-y-1 pt-1 list-disc list-inside">
                                     <li>Développement d'applications logicielles et administration de l'infrastructure réseau.</li>
@@ -285,11 +443,11 @@
 
                         </div>
 
-                        <!-- 3. BACCALAURÉAT -->
-                        <div class="relative group p-3 -ml-3 rounded-xl border border-transparent hover:border-indigo-500/40 hover:bg-slate-800/40 transition-all duration-200 cursor-default">
-                            <span class="absolute -left-[23px] top-4 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#111726] group-hover:bg-indigo-400 group-hover:scale-125 transition-all"></span>
-                            <span class="text-xs font-mono text-slate-400 group-hover:text-indigo-400 transition-colors">Juin 2024</span>
-                            <h4 class="text-base font-bold text-white group-hover:text-indigo-300 transition-colors">Baccalauréat Mathématiques & Physique</h4>
+                        <!-- 3. BACCALAURÉAT (Même éclairage doux que le CESI) -->
+                        <div class="relative group p-3 -ml-3 rounded-xl border border-transparent hover:border-indigo-500/40 hover:bg-indigo-500/5 transition-all duration-200 cursor-default">
+                            <span class="absolute -left-[23px] top-4 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#111726] group-hover:bg-indigo-500 group-hover:scale-125 transition-all"></span>
+                            <span class="text-xs font-mono text-slate-400 group-hover:text-indigo-500 transition-colors">Juin 2024</span>
+                            <h4 class="text-base font-bold text-white group-hover:text-indigo-500 transition-colors">Baccalauréat Mathématiques & Physique</h4>
                             <p class="text-xs text-slate-400">Mention Bien — Lycée de Bansoa-Mbri</p>
                         </div>
 
@@ -398,7 +556,7 @@
             </div>
 
             <!-- CONTENEUR GÉNÉRÉ DYNAMIQUEMENT PAR JAVASCRIPT -->
-            <div id="skills-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div id="skills-container" class="grid md:grid-cols-2 gap-6">
                 <!-- Les cartes de compétences s'injecteront automatiquement ici -->
             </div>
 
@@ -521,7 +679,7 @@
                             <label for="subject-select" class="text-xs font-semibold text-slate-300 flex items-center gap-2">
                                 <i class="fa-solid fa-list-check text-indigo-400"></i> Objet du message
                             </label>
-                            <select id="subject-select" name="subject_category" onchange="handleSubjectChange()" required class="w-full bg-slate-900/90 border border-slate-800 rounded-xl px-4 py-3 text-sm text-slate-100 focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer">
+                            <select id="subject-select" name="subject_category" onchange="handleSubjectChange()" required class="w-full bg-slate-900/90 border border-slate-800 rounded-xl px-4 py-3 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer">
                                 <option value="" disabled selected>Choisissez l'objet de votre message...</option>
                                 <option value="Proposition de Stage / Alternance">Proposition de Stage / Alternance</option>
                                 <option value="Question sur un Projet">Question sur un Projet</option>
@@ -543,7 +701,7 @@
                             <label for="message" class="text-xs font-semibold text-slate-300 flex items-center gap-2">
                                 <i class="fa-solid fa-comment-dots text-indigo-400"></i> Votre Message
                             </label>
-                            <textarea id="message" name="message" rows="4" required placeholder="Écrivez votre message ici..." class="w-full bg-slate-900/90 border border-slate-800 rounded-xl px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition-colors resize-none"></textarea>
+                            <textarea id="message" name="message" rows="4" required placeholder="Écrivez votre message ici..." class="w-full bg-slate-900/90 border border-slate-800 rounded-xl px-4 py-3 text-sm text-slate-800 dark:text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition-colors resize-none"></textarea>
                         </div>
 
                         <!-- ZONE D'AFFICHAGE DU MESSAGE DE CONFIRMATION / ERREUR -->
@@ -572,38 +730,45 @@
 
 
     <!-- ================================================================= -->
-    <!-- SCRIPT JAVASCRIPT CENTRALISÉ (CORRIGÉ & STABLE)                   -->
+    <!-- SCRIPT JAVASCRIPT CENTRALISÉ                                      -->
     <!-- ================================================================= -->
     <script>
-        /* -------------------------------------------------------------------
-        1. BASE DE DONNÉES DES PROJETS (MY_PROJECTS)
-        ------------------------------------------------------------------- */
+        /* ========================================================================
+           1. PARTIE PROJETS — BASE DE DONNÉES (MODIFIER / AJOUTER UN PROJET ICI)
+           ======================================================================== */
         const MY_PROJECTS = [
+            // --------------------------------------------------------------------
+            // PROJET 1
+            // --------------------------------------------------------------------
             {
                 id: 1,
                 title: "Portfolio Web Interactif",
-                category: "Développement Logiciel & Web",
-                badgeText: "Web/SPA",
+                category: "Développement Logiciel & Web", // Sert uniquement au bouton de filtre
+                badgeText: "Web / SPA",                    // Texte affiché sur le badge de l'image
                 badgeColor: "bg-indigo-600/90",
                 image: "projet1.jpg",
-                shortDesc: "Single Page Application personnalisée en thème sombre avec navigation JavaScript fluide et design responsive.",
+                shortDesc: "Single Page Application personnalisée double thème (Nuit & Crème) avec navigation JavaScript fluide et design responsive.",
                 fullDesc: "Conception et développement d'un portfolio web responsive en Single Page Application (SPA). L'objectif est de présenter mon profil d'élève-ingénieur CESI, mes compétences et mon parcours de manière claire et moderne aux recruteurs.",
                 context: "Projet Personnel & Valorisation Professionnelle (2026)",
                 features: [
-                    "Architecture SPA sans rechargement de page",
-                    "Design Thème Sombre 'Glassmorphism' avec Tailwind CSS",
+                    "Architecture SPA sans rechargement de page avec gestion de l'historique navigateur",
+                    "Double thème interactif (Indigo Nuit & Crème) avec sauvegarde des préférences",
                     "Système de modales pour agrandissement d'images et fiches détaillées",
-                    "Ergonomie optimisée et boutons de guidage direct"
+                    "Ergonomie responsive adaptée aux mobiles, tablettes et écrans desktop"
                 ],
                 tech: ["HTML5", "Tailwind CSS", "JavaScript ES6", "FontAwesome"],
                 githubUrl: "https://github.com/Christ-CHOUMELE/Portfolio",
                 githubAvailable: true
             },
+
+            // --------------------------------------------------------------------
+            // PROJET 2
+            // --------------------------------------------------------------------
             {
                 id: 2,
                 title: "Qualité air Clair Data",
-                category: "Data & IA",
-                badgeText: "Database",
+                category: "Data & IA",                    // Sert uniquement au bouton de filtre
+                badgeText: "Database",                     // Texte affiché sur le badge de l'image
                 badgeColor: "bg-purple-600/90",
                 image: "projet2.jpg",
                 shortDesc: "Conception et réalisation d'une base de données relationnelle sous MySQL pour centraliser et exploiter les données de qualité de l'air en France.",
@@ -620,19 +785,24 @@
                 githubUrl: "https://github.com/Christ-CHOUMELE/Qualite-air-cleardata",
                 githubAvailable: true
             },
+
+            // --------------------------------------------------------------------
+            // PROJET 3
+            // --------------------------------------------------------------------
             {
                 id: 3,
                 title: "Modélisation Réseau & Subnetting",
-                category: "Systèmes, Réseaux & Sécurité",
+                category: "Systèmes, Réseaux & Sécurité", // Sert uniquement au bouton de filtre
+                badgeText: "Réseau / IPv4",                // Texte affiché sur le badge de l'image
                 badgeColor: "bg-emerald-600/90",
                 image: "projet3.jpg",
                 shortDesc: "Architecture d'entreprise avec routage dynamique, création de VLANs sécurisés et plan d'adressage IP.",
                 fullDesc: "Conception et simulation de l'infrastructure réseau d'une entreprise multi-sites sur Cisco Packet Tracer. Calcul et découpage d'adressage IP (VLSM) et mise en place d'une politique de sécurité par VLANs.",
-                context: "Projet d'Infrastructure Réseau Stage polyvalent SI : Développement & infrastructure (juin 2025)",
+                context: "Projet d'Infrastructure Réseau — Stage polyvalent SI : Développement & Infrastructure (Juin 2025)",
                 features: [
                     "Découpage et plan d'adressage IPv4 optimisé (Subnetting / VLSM)",
                     "Configuration des commutateurs (VLANs, Trunking 802.1Q)",
-                    "Routage inter-VLAN et test de connectivité sous Packet Tracer"
+                    "Routage inter-VLAN et tests de connectivité sous Packet Tracer"
                 ],
                 tech: ["Packet Tracer", "VLAN", "IPv4 / Subnetting"],
                 githubUrl: null,
@@ -640,59 +810,62 @@
             }
         ];
 
-        /* -------------------------------------------------------------------
-        2. BASE DE DONNÉES DES COMPÉTENCES (SKILLS_DATA)
-        ------------------------------------------------------------------- */
-        const SKILLS_DATA = [
-            {
-                title: "Langages & Web",
-                subtitle: "Programmation Frontend & Backend",
-                icon: "fa-code",
-                color: "indigo",
-                skills: [
-                    { name: "HTML5 / CSS3 / Tailwind CSS", level: "85%", tag: "Avancé" },
-                    { name: "JavaScript (ES6+)", level: "75%", tag: "Intermédiaire" },
-                    { name: "Java (POO)", level: "65%", tag: "Intermédiaire" }
-                ]
-            },
-            {
-                title: "Réseaux & Infrastructures",
-                subtitle: "Routing, VLANs & Adressage",
-                icon: "fa-network-wired",
-                color: "purple",
-                skills: [
-                    { name: "Adressage IPv4 / Subnetting (VLSM)", level: "85%", tag: "Avancé" },
-                    { name: "Cisco Packet Tracer", level: "75%", tag: "Intermédiaire" },
-                    { name: "VLANs & Routing Inter-VLAN", level: "70%", tag: "Intermédiaire" }
-                ]
-            },
-            {
-                title: "Bases de données",
-                subtitle: "SGBD & Modélisation Data",
-                icon: "fa-database",
-                color: "teal",
-                skills: [
-                    { name: "MySQL / SQL", level: "75%", tag: "Intermédiaire" },
-                    { name: "phpMyAdmin", level: "70%", tag: "Intermédiaire" },
-                    { name: "Modélisation (MCD / MLD)", level: "60%", tag: "Bases" }
-                ]
-            },
-            {
-                title: "Outils & Environnements",
-                subtitle: "Logiciels de développement & Versioning",
-                icon: "fa-toolbox",
-                color: "emerald",
-                skills: [
-                    { name: "Git / GitHub", level: "75%", tag: "Intermédiaire" },
-                    { name: "VS Code / NetBeans IDE", level: "85%", tag: "Avancé" }
-                ]
-            }
-        ];
 
-        /* -------------------------------------------------------------------
-        3. GESTION DU FILTRAGE DYNAMIQUE DES PROJETS
-        ------------------------------------------------------------------- */
+        /* ========================================================================
+           2. PARTIE PROJETS — RENDU & FILTRAGE (NE PAS TOUCHER SAUF DESIGN)
+           ======================================================================== */
+        let currentProjectFilter = 'all'; // Mémorise le filtre sélectionné
+
+        function renderProjects(projectsList = MY_PROJECTS) {
+            const container = document.getElementById('projects-grid');
+            if (!container) return;
+
+            if (projectsList.length === 0) {
+                container.innerHTML = `<div class="col-span-full text-center py-12 text-slate-400 font-mono text-sm">Aucun projet dans cette catégorie pour le moment.</div>`;
+                return;
+            }
+
+            container.innerHTML = projectsList.map(project => {
+                const githubBtnHTML = project.githubAvailable 
+                    ? `<a href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" class="w-full py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold flex items-center justify-center gap-2 transition-colors">
+                        <i class="fa-brands fa-github text-sm"></i> Code GitHub
+                    </a>`
+                    : `<button type="button" onclick="alert('Le code source de ce projet sera bientôt disponible sur GitHub !')" class="w-full py-2 px-3 rounded-xl bg-slate-800/60 text-slate-400 text-xs font-medium flex items-center justify-center gap-2 border border-slate-700/50 hover:text-slate-200 transition-colors cursor-pointer">
+                        <i class="fa-solid fa-clock text-amber-400"></i> Code bientôt disponible
+                    </button>`;
+
+                return `
+                    <div class="bg-[#111726] border border-slate-800 rounded-2xl overflow-hidden hover:border-indigo-500/50 transition-all group flex flex-col justify-between">
+                        <div>
+                            <div onclick="openImageModal('${project.image}', '${project.title.replace(/'/g, "\\'")}')" class="relative h-48 bg-slate-900 overflow-hidden border-b border-slate-800 cursor-zoom-in group/img">
+                                <img src="${project.image}" alt="${project.title}" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\\'w-full h-full flex flex-col items-center justify-center bg-indigo-950/30 text-indigo-400 font-mono text-xs gap-2\\'><i class=\\'fa-solid fa-expand text-xl opacity-70\\'></i><i class=\\'fa-solid fa-code text-3xl\\'></i><span>Cliquez pour agrandir</span></div>';">
+                                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full ${project.badgeColor} text-white text-[10px] font-bold tracking-wide shadow-sm">${project.badgeText || project.category}</span>
+                            </div>
+
+                            <div class="p-5 space-y-3">
+                                <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">${project.title}</h3>
+                                <p class="text-xs text-slate-400 leading-relaxed">${project.shortDesc}</p>
+                                
+                                <div class="flex flex-wrap gap-1.5 pt-1">
+                                    ${project.tech.map(t => `<span class="px-2 py-0.5 rounded-md bg-slate-800 text-slate-300 font-mono text-[11px]">${t}</span>`).join('')}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-5 pt-0 space-y-2">
+                            <button type="button" onclick="openProjectDetails(${project.id})" class="w-full py-2 px-3 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 text-indigo-300 border border-indigo-500/30 text-xs font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer">
+                                <i class="fa-solid fa-circle-info"></i> Détails du projet
+                            </button>
+                            ${githubBtnHTML}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
         function filterProjects(category) {
+            currentProjectFilter = category; // Sauvegarde le filtre actif
+
             document.querySelectorAll('.project-filter-btn').forEach(btn => {
                 if (btn.getAttribute('data-filter') === category) {
                     btn.className = "project-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 text-white border border-indigo-500 shadow-md transition-all cursor-pointer";
@@ -708,59 +881,83 @@
             renderProjects(filteredList);
         }
 
-        /* -------------------------------------------------------------------
-        4. RENDU DYNAMIQUE DES PROJETS
-        ------------------------------------------------------------------- */
-        function renderProjects(projectsList = MY_PROJECTS) {
-            const container = document.getElementById('projects-grid');
-            if (!container) return;
 
-            if (projectsList.length === 0) {
-                container.innerHTML = `<div class="col-span-full text-center py-12 text-slate-400 font-mono text-sm">Aucun projet dans cette catégorie pour le moment.</div>`;
-                return;
+        /* ========================================================================
+           3. PARTIE COMPÉTENCES — BASE DE DONNÉES (MODIFIER / AJOUTER ICI)
+           ======================================================================== */
+        const SKILLS_DATA = [
+            // --------------------------------------------------------------------
+            // CATÉGORIE 1 : LANGAGES & DÉVELOPPEMENT
+            // --------------------------------------------------------------------
+            {
+                title: "Langages & Développement",
+                subtitle: "Programmation logicielle, système & Web",
+                icon: "fa-code",
+                color: "indigo",
+                skills: [
+                    { name: "HTML5 / CSS3 / Tailwind CSS", level: "85%", tag: "Avancé" },
+                    { name: "JavaScript (ES6+)", level: "75%", tag: "Intermédiaire" },
+                    { name: "Python", level: "70%", tag: "Intermédiaire" },
+                    { name: "Java (POO)", level: "70%", tag: "Intermédiaire" },
+                    { name: "SQL", level: "75%", tag: "Intermédiaire" },
+                    { name: "C / C++", level: "55%", tag: "Bases" }
+                ]
+            },
+
+            // --------------------------------------------------------------------
+            // CATÉGORIE 2 : RÉSEAUX & SYSTÈMES
+            // --------------------------------------------------------------------
+            {
+                title: "Réseaux & Systèmes",
+                subtitle: "Infrastructures, Routage & Linux",
+                icon: "fa-network-wired",
+                color: "purple",
+                skills: [
+                    { name: "Adressage IPv4 / Subnetting (VLSM)", level: "85%", tag: "Avancé" },
+                    { name: "VLANs & Routage Inter-VLAN", level: "75%", tag: "Intermédiaire" },
+                    { name: "Administration Linux", level: "70%", tag: "Intermédiaire" },
+                    { name: "Architecture & Déploiement Réseau", level: "70%", tag: "Intermédiaire" }
+                ]
+            },
+
+            // --------------------------------------------------------------------
+            // CATÉGORIE 3 : BASES DE DONNÉES
+            // --------------------------------------------------------------------
+            {
+                title: "Bases de données",
+                subtitle: "SGBD & Modélisation Data",
+                icon: "fa-database",
+                color: "teal",
+                skills: [
+                    { name: "MySQL (SGBD)", level: "75%", tag: "Intermédiaire" },
+                    { name: "Modélisation (MCD / MLD / MPD)", level: "75%", tag: "Intermédiaire" },
+                    { name: "phpMyAdmin", level: "45%", tag: "Débutant" }
+                ]
+            },
+
+            // --------------------------------------------------------------------
+            // CATÉGORIE 4 : OUTILS & ENVIRONNEMENTS
+            // --------------------------------------------------------------------
+            {
+                title: "Outils & Environnements",
+                subtitle: "Dev, Virtualisation, Réseau & CAO",
+                icon: "fa-toolbox",
+                color: "emerald",
+                skills: [
+                    { name: "VS Code / Visual Studio", level: "85%", tag: "Avancé" },
+                    { name: "NetBeans IDE (Java)", level: "75%", tag: "Intermédiaire" },
+                    { name: "Git / GitHub", level: "75%", tag: "Intermédiaire" },
+                    { name: "Cisco Packet Tracer", level: "75%", tag: "Intermédiaire" },
+                    { name: "VirtualBox / VMware", level: "70%", tag: "Intermédiaire" },
+                    { name: "Fusion 360 (CAO 3D)", level: "55%", tag: "Bases" }
+                ]
             }
+        ];
 
-            container.innerHTML = projectsList.map(project => {
-                const githubBtnHTML = project.githubAvailable 
-                    ? `<a href="${project.githubUrl}" target="_blank" class="w-full py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold flex items-center justify-center gap-2 transition-colors">
-                        <i class="fa-brands fa-github text-sm"></i> Code GitHub
-                    </a>`
-                    : `<button onclick="alert('Le code source de ce projet sera bientôt disponible sur GitHub !')" class="w-full py-2 px-3 rounded-xl bg-slate-800/60 text-slate-400 text-xs font-medium flex items-center justify-center gap-2 border border-slate-700/50 hover:text-slate-200 transition-colors">
-                        <i class="fa-solid fa-clock text-amber-400"></i> Code bientôt disponible
-                    </button>`;
 
-                return `
-                    <div class="bg-[#111726] border border-slate-800 rounded-2xl overflow-hidden hover:border-indigo-500/50 transition-all group flex flex-col justify-between">
-                        <div>
-                            <div onclick="openImageModal('${project.image}', '${project.title}')" class="relative h-48 bg-slate-900 overflow-hidden border-b border-slate-800 cursor-zoom-in group/img">
-                                <img src="${project.image}" alt="${project.title}" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300" onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\\'w-full h-full flex flex-col items-center justify-center bg-indigo-950/30 text-indigo-400 font-mono text-xs gap-2\\'><i class=\\'fa-solid fa-expand text-xl opacity-70\\'></i><i class=\\'fa-solid fa-code text-3xl\\'></i><span>Cliquez pour agrandir</span></div>';">
-                                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full ${project.badgeColor} text-white text-[10px] font-bold tracking-wide">${project.category}</span>
-                            </div>
-
-                            <div class="p-5 space-y-3">
-                                <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">${project.title}</h3>
-                                <p class="text-xs text-slate-400 leading-relaxed">${project.shortDesc}</p>
-                                
-                                <div class="flex flex-wrap gap-1.5 pt-1">
-                                    ${project.tech.map(t => `<span class="px-2 py-0.5 rounded-md bg-slate-800 text-slate-300 font-mono text-[11px]">${t}</span>`).join('')}
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="p-5 pt-0 space-y-2">
-                            <button onclick="openProjectDetails(${project.id})" class="w-full py-2 px-3 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 text-indigo-300 border border-indigo-500/30 text-xs font-semibold flex items-center justify-center gap-2 transition-colors">
-                                <i class="fa-solid fa-circle-info"></i> Détails du projet
-                            </button>
-                            ${githubBtnHTML}
-                        </div>
-                    </div>
-                `;
-            }).join('');
-        }
-
-        /* -------------------------------------------------------------------
-        5. RENDU DYNAMIQUE DES COMPÉTENCES (GÉNÉRATEUR DE CARTES)
-        ------------------------------------------------------------------- */
+        /* ========================================================================
+           4. PARTIE COMPÉTENCES — RENDU (GÉNÈRE LES CARTES AUTOMATIQUEMENT)
+           ======================================================================== */
         function renderSkills() {
             const container = document.getElementById('skills-container');
             if (!container) return;
@@ -799,9 +996,10 @@
             }).join('');
         }
 
-        /* -------------------------------------------------------------------
-        6. NAVIGATION ENTRE LES ONGLETS (SPA)
-        ------------------------------------------------------------------- */
+
+        /* ========================================================================
+           5. NAVIGATION SPA & MENU MOBILE
+           ======================================================================== */
         function switchTab(tabId, pushToHistory = true) {
             const formStatus = document.getElementById('form-status');
             if (formStatus) formStatus.classList.add('hidden');
@@ -828,10 +1026,8 @@
                 selectedBtn.classList.add('bg-indigo-600', 'text-white', 'shadow-md');
             }
 
-            // Si on passe sur l'onglet compétences, on déclenche le rendu
-            if (tabId === 'skills') {
-                renderSkills();
-            }
+            if (tabId === 'skills') renderSkills();
+            if (tabId === 'projects') filterProjects(currentProjectFilter);
 
             if (pushToHistory) {
                 history.pushState({ tabId: tabId }, '', '#' + tabId);
@@ -841,24 +1037,27 @@
         }
 
         window.addEventListener('popstate', (event) => {
-            if (event.state && event.state.tabId) {
-                switchTab(event.state.tabId, false);
-            } else {
-                const hash = window.location.hash.replace('#', '') || 'home';
-                switchTab(hash, false);
-            }
+            const tabId = (event.state && event.state.tabId)
+                ? event.state.tabId
+                : (window.location.hash.replace('#', '') || 'home');
+            switchTab(tabId, false);
         });
 
         function toggleMobileMenu() {
             const mobileMenu = document.getElementById('mobile-menu');
-            if (mobileMenu) {
-                mobileMenu.classList.toggle('hidden');
+            const menuBtnIcon = document.querySelector('#mobile-menu-btn i');
+            if (!mobileMenu) return;
+
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            if (menuBtnIcon) {
+                menuBtnIcon.className = isHidden ? 'fa-solid fa-bars' : 'fa-solid fa-xmark';
             }
         }
 
-        /* -------------------------------------------------------------------
-        7. MODALES (IMAGE & DÉTAILS)
-        ------------------------------------------------------------------- */
+
+        /* ========================================================================
+           6. MODALES (APERÇU IMAGE & FICHE DÉTAILLÉE PROJET)
+           ======================================================================== */
         function openImageModal(imgSrc, caption) {
             const modal = document.getElementById('image-modal');
             const container = document.getElementById('modal-img-container');
@@ -926,16 +1125,92 @@
             }
         }
 
-        /* -------------------------------------------------------------------
-        8. INITIALISATION AU CHARGEMENT DE LA PAGE
-        ------------------------------------------------------------------- */
-        document.addEventListener('DOMContentLoaded', () => {
-            const initialTab = window.location.hash.replace('#', '') || 'home';
-            history.replaceState({ tabId: initialTab }, '', '#' + initialTab);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeImageModal();
+                closeDetailsModal();
+            }
+        });
+
+
+        /* ========================================================================
+           7. THÈME CLAIR / SOMBRE & FORMULAIRE DE CONTACT
+           ======================================================================== */
+        function toggleTheme() {
+            const html = document.documentElement;
+            const icon = document.getElementById('theme-icon');
             
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+                if (icon) icon.className = 'fa-solid fa-moon text-indigo-600';
+            } else {
+                html.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+                if (icon) icon.className = 'fa-solid fa-sun text-amber-400';
+            }
+        }
+
+        if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.classList.remove('dark');
+        }
+
+        function handleSubjectChange() {
+            const select = document.getElementById('subject-select');
+            const customContainer = document.getElementById('other-subject-container');
+            const customInput = document.getElementById('custom-subject');
+
+            if (select && select.value === 'Autre') {
+                if (customContainer) customContainer.classList.remove('hidden');
+                if (customInput) {
+                    customInput.setAttribute('required', 'required');
+                    customInput.focus();
+                }
+            } else if (customContainer) {
+                customContainer.classList.add('hidden');
+                if (customInput) {
+                    customInput.removeAttribute('required');
+                    customInput.value = '';
+                }
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const icon = document.getElementById('theme-icon');
+            if (icon && !document.documentElement.classList.contains('dark')) {
+                icon.className = 'fa-solid fa-moon text-indigo-600';
+            }
+
             renderProjects();
             renderSkills();
 
+            const initialTab = window.location.hash.replace('#', '') || 'home';
+            history.replaceState({ tabId: initialTab }, '', '#' + initialTab);
+            if (initialTab !== 'home') {
+                switchTab(initialTab, false);
+            }
+
+            // Relais de survol BTS -> Stage (Ambre en clair, Indigo en sombre)
+            const btsCard = document.getElementById('bts-card');
+            const stageCard = document.getElementById('stage-card');
+            if (btsCard && stageCard) {
+                btsCard.addEventListener('mouseenter', () => {
+                    stageCard.classList.add(
+                        '!border-amber-500', 'dark:!border-indigo-500',
+                        '!bg-amber-100/90', 'dark:!bg-indigo-500/10',
+                        'shadow-[0_4px_20px_rgba(245,158,11,0.28)]', 'dark:shadow-none'
+                    );
+                });
+                btsCard.addEventListener('mouseleave', () => {
+                    stageCard.classList.remove(
+                        '!border-amber-500', 'dark:!border-indigo-500',
+                        '!bg-amber-100/90', 'dark:!bg-indigo-500/10',
+                        'shadow-[0_4px_20px_rgba(245,158,11,0.28)]', 'dark:shadow-none'
+                    );
+                });
+            }
+
+            // Envoi asynchrone du formulaire de contact
             const contactForm = document.getElementById('contact-form');
             const formStatus = document.getElementById('form-status');
 
@@ -997,26 +1272,6 @@
                 });
             }
         });
-
-        function handleSubjectChange() {
-            const select = document.getElementById('subject-select');
-            const customContainer = document.getElementById('other-subject-container');
-            const customInput = document.getElementById('custom-subject');
-
-            if (select && select.value === 'Autre') {
-                if (customContainer) customContainer.classList.remove('hidden');
-                if (customInput) {
-                    customInput.setAttribute('required', 'required');
-                    customInput.focus();
-                }
-            } else if (customContainer) {
-                customContainer.classList.add('hidden');
-                if (customInput) {
-                    customInput.removeAttribute('required');
-                    customInput.value = '';
-                }
-            }
-        }
     </script>
 
 
