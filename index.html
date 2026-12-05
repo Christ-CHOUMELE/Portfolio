@@ -1,35 +1,38 @@
 <!DOCTYPE html>
 <html lang="fr" class="dark">
 <head>
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="apple-touch-icon" href="favicon.png">
+    <!-- 0. Favicons multi-tailles (dossier placé au même niveau que index.html) -->
+    <link rel="icon" type="image/x-icon" href="favicons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
 
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Christ CHOUMELE | Portfolio Élève-Ingénieur</title>
-    
-    <!-- 1. Balise de vérification Google Search Console -->
-    <meta name="google-site-verification" content="8Pk2FXi9Lk6-iyFVRROHexnFG4cJXT9FLj3Irv5KH90" />
 
-    <!-- 2. Balises SEO pour les résultats de recherche Google -->
-    <meta name="description" content="Portfolio de Christ CHOUMELE, Élève-Ingénieur Informatique au CESI Lyon (Villeurbanne). Projets en développement logiciel, web, bases de données et réseaux. Recherche de stage et alternance." />
-    <meta name="keywords" content="Christ CHOUMELE, Christ Victorin CHOUMELE TEMATIO, Portfolio, Élève-Ingénieur Informatique, étudiant ingénieurie, CESI Lyon, Villeurbanne, Développement Web, Python, Java, SQL, Réseaux, Stage, Alternance" />
-    <meta name="author" content="Christ Victorin CHOUMELE TEMATIO" />
-    <meta name="robots" content="index, follow" />
+    <!-- 1. Vérification Google Search Console -->
+    <meta name="google-site-verification" content="8Pk2FXi9Lk6-iyFVRROHexnFG4cJXT9FLj3Irv5KH90">
 
-    <!-- 3. Open Graph (Aperçu propre lors du partage du lien sur LinkedIn) -->
-    <meta property="og:title" content="Christ CHOUMELE | Portfolio Élève-Ingénieur Informatique" />
-    <meta property="og:description" content="Découvrez mes projets informatiques, mes compétences techniques et mon parcours au CESI Lyon." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://christ-choumele.github.io/Portefeuille/" />
+    <!-- 2. Balises SEO -->
+    <meta name="description" content="Portfolio de Christ CHOUMELE, Élève-Ingénieur Informatique au CESI Lyon (Villeurbanne). Projets en développement logiciel, web, bases de données et réseaux. Recherche de stage et alternance.">
+    <meta name="keywords" content="Christ CHOUMELE, Christ Victorin CHOUMELE TEMATIO, Portfolio, Élève-Ingénieur Informatique, étudiant ingénieurie, CESI Lyon, Villeurbanne, Développement Web, Python, Java, SQL, Réseaux, Stage, Alternance">
+    <meta name="author" content="Christ Victorin CHOUMELE TEMATIO">
+    <meta name="robots" content="index, follow">
 
+    <!-- 3. Open Graph (LinkedIn & réseaux sociaux) -->
+    <meta property="og:site_name" content="Portfolio Christ CHOUMELE">
+    <meta property="og:title" content="Christ CHOUMELE | Portfolio Élève-Ingénieur Informatique">
+    <meta property="og:description" content="Découvrez mes projets informatiques, mes compétences techniques et mon parcours au CESI Lyon.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://christ-choumele.github.io/Portfolio/">
+    <meta property="og:image" content="https://christ-choumele.github.io/Portfolio/photolien.png">
 
-    <!-- FontAwesome Icons -->
+    <!-- 4. Polices & Icônes -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
-    <!-- Tailwind CSS (Gère toutes les couleurs et styles) -->
+
+    <!-- 5. Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -46,34 +49,33 @@
                     }
                 }
             }
-        }
+        };
     </script>
-    <!--===================================================================-->
-    <!-- THÈME CLAIR CRÈME / IVOIRE (Actif quand .dark est retiré de <html>)-->
-    <!--=================================================================== -->
+
+    <!-- 6. Thème clair crème / ivoire (actif quand .dark est absent de <html>) -->
     <style>
         html:not(.dark) body {
-            background-color: #FAF6EE !important; /* Fond crème chaud (échantillon 3) */
-            color: #141B2D !important;            /* Texte bleu nuit profond */
+            background-color: #FAF6EE !important;
+            color: #141B2D !important;
             transition: background-color 0.25s ease, color 0.25s ease;
         }
 
-        /* Lisibilité du menu déroulant (select) selon le thème */
         html.dark select,
         html.dark select option {
             background-color: #0f172a;
             color: #f1f5f9;
         }
+
         html:not(.dark) select,
         html:not(.dark) select option {
             background-color: #FFFDF9 !important;
             color: #141B2D !important;
         }
+
         html:not(.dark) select:invalid {
             color: #64748b !important;
         }
 
-        /* Barre de navigation, menu mobile et pied de page */
         html:not(.dark) nav,
         html:not(.dark) footer,
         html:not(.dark) #mobile-menu {
@@ -81,7 +83,6 @@
             border-color: #E5DEC9 !important;
         }
 
-        /* Cartes principales et conteneurs (Blanc ivoire lumineux - échantillon 2) */
         html:not(.dark) .bg-\[\#111726\],
         html:not(.dark) .bg-\[\#111726\]\/80,
         html:not(.dark) .bg-slate-900,
@@ -91,7 +92,6 @@
             box-shadow: 0 4px 14px rgba(20, 27, 45, 0.05);
         }
 
-        /* Sous-blocs internes, tags techniques et encart Stage */
         html:not(.dark) .bg-\[\#090d16\],
         html:not(.dark) .bg-\[\#090d16\]\/70,
         html:not(.dark) .bg-slate-800,
@@ -101,7 +101,6 @@
             color: #1E293B !important;
         }
 
-        /* Bordures et séparateurs */
         html:not(.dark) .border-slate-800,
         html:not(.dark) .border-slate-800\/80,
         html:not(.dark) .border-slate-800\/60,
@@ -109,30 +108,28 @@
             border-color: #E2D9C5 !important;
         }
 
-        /* Hiérarchie des textes */
         html:not(.dark) .text-white {
             color: #141B2D !important;
         }
+
         html:not(.dark) .text-slate-200,
         html:not(.dark) .text-slate-300 {
             color: #2D3748 !important;
         }
+
         html:not(.dark) .text-slate-400,
         html:not(.dark) .text-slate-500 {
             color: #5A6577 !important;
         }
 
-        /* Dégradé du nom sur l'accueil adapté au fond clair */
         html:not(.dark) h1 span.bg-clip-text {
             background-image: linear-gradient(to right, #4338ca, #6366f1, #312e81) !important;
         }
 
-        /* Pastilles de la frise chronologique */
         html:not(.dark) .border-\[\#111726\] {
             border-color: #FFFDF9 !important;
         }
 
-        /* Conserver le texte blanc pur sur les boutons actifs et badges colorés */
         html:not(.dark) .bg-indigo-600,
         html:not(.dark) .bg-indigo-600 span,
         html:not(.dark) .bg-indigo-600 i,
@@ -142,30 +139,27 @@
             color: #ffffff !important;
         }
 
-        /* Restaurer l'éclairage coloré des bordures au survol en mode crème */
         html:not(.dark) .hover\:border-indigo-500\/40:hover,
         html:not(.dark) .hover\:border-indigo-500\/50:hover {
             border-color: rgba(99, 102, 241, 0.55) !important;
             box-shadow: 0 6px 20px rgba(99, 102, 241, 0.08) !important;
         }
+
         html:not(.dark) .hover\:border-purple-500\/40:hover {
             border-color: rgba(168, 85, 247, 0.55) !important;
             box-shadow: 0 6px 20px rgba(168, 85, 247, 0.08) !important;
         }
+
         html:not(.dark) .hover\:border-teal-500\/40:hover {
             border-color: rgba(20, 184, 166, 0.55) !important;
             box-shadow: 0 6px 20px rgba(20, 184, 166, 0.08) !important;
         }
+
         html:not(.dark) .hover\:border-emerald-500\/40:hover {
             border-color: rgba(16, 185, 129, 0.55) !important;
             box-shadow: 0 6px 20px rgba(16, 185, 129, 0.08) !important;
         }
 
-        /* =====================================================================
-        RESTAURATION GLOBALE DES EFFETS DE SURVOL (HOVER) EN MODE CRÈME
-        ===================================================================== */
-
-        /* 1. Boutons d'action (Accueil, Filtres Projets, Thème, Retour) */
         html:not(.dark) .hover\:border-indigo-500:hover,
         html:not(.dark) .hover\:border-indigo-500\/40:hover,
         html:not(.dark) .hover\:border-indigo-500\/50:hover {
@@ -177,19 +171,16 @@
             color: #4f46e5 !important;
         }
 
-        /* 2. Onglets inactifs de la barre de navigation et filtres au survol */
         html:not(.dark) nav .nav-btn:not(.bg-indigo-600):hover,
         html:not(.dark) .hover\:text-white:hover {
             color: #4f46e5 !important;
             background-color: rgba(79, 70, 229, 0.08) !important;
         }
 
-        /* 3. Titres des cartes de projets au survol de la carte (.group:hover) */
         html:not(.dark) .group:hover .group-hover\:text-indigo-400 {
             color: #4f46e5 !important;
         }
 
-        /* 4. Boutons secondaires dans les cartes de projets (Code GitHub, Détails) */
         html:not(.dark) .hover\:bg-slate-700:hover,
         html:not(.dark) .hover\:bg-slate-800:hover {
             background-color: #E8E0CE !important;
@@ -197,14 +188,14 @@
         }
     </style>
 
-    <!--===================================================================-->
+    <!-- 7. Données structurées JSON-LD (WebSite) -->
     <script type="application/ld+json">
     {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Portfolio Christ CHOUMELE",
-    "alternateName": "Christ CHOUMELE",
-    "url": "https://christ-choumele.github.io/Portfolio/"
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Portfolio Christ CHOUMELE",
+      "alternateName": "Christ CHOUMELE",
+      "url": "https://christ-choumele.github.io/Portfolio/"
     }
     </script>
 </head>
