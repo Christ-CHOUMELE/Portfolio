@@ -1,0 +1,341 @@
+/* =========================================================================
+   1. DESIGN TOKENS (VARIABLES CSS : THÈME SOMBRE & THÈME CLAIR CRÈME/IVOIRE)
+   ========================================================================= */
+:root {
+    --bg-page: #090d16;
+    --bg-nav: rgba(9, 13, 22, 0.85);
+    --bg-card: #111726;
+    --bg-inset: #090d16;
+    --bg-select: #0f172a;
+
+    --border-main: #1e293b;
+    --border-subtle: rgba(30, 41, 59, 0.8);
+
+    --text-primary: #ffffff;
+    --text-body: #e2e8f0;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+
+    --brand-400: #818cf8;
+    --brand-500: #6366f1;
+    --brand-600: #4f46e5;
+    --brand-700: #4338ca;
+
+    --shadow-card: none;
+}
+
+html:not(.dark) {
+    --bg-page: #FAF6EE;
+    --bg-nav: rgba(250, 246, 238, 0.92);
+    --bg-card: #FFFDF9;
+    --bg-inset: #F4EFE4;
+    --bg-select: #FFFDF9;
+
+    --border-main: #E2D9C5;
+    --border-subtle: #E5DEC9;
+
+    --text-primary: #141B2D;
+    --text-body: #141B2D;
+    --text-secondary: #2D3748;
+    --text-muted: #5A6577;
+
+    --brand-400: #4f46e5;
+    --brand-500: #4f46e5;
+    --brand-600: #4338ca;
+    --brand-700: #312e81;
+
+    --shadow-card: 0 4px 14px rgba(20, 27, 45, 0.05);
+}
+
+/* =========================================================================
+   2. THÈME CLAIR CRÈME / IVOIRE
+   ========================================================================= */
+html:not(.dark) body {
+    background-color: var(--bg-page) !important;
+    color: var(--text-body) !important;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+html.dark select,
+html.dark select option {
+    background-color: var(--bg-select);
+    color: #f1f5f9;
+}
+
+html:not(.dark) select,
+html:not(.dark) select option {
+    background-color: var(--bg-select) !important;
+    color: var(--text-primary) !important;
+}
+
+html:not(.dark) select:invalid {
+    color: #64748b !important;
+}
+
+html:not(.dark) nav,
+html:not(.dark) footer,
+html:not(.dark) #mobile-menu {
+    background-color: var(--bg-nav) !important;
+    border-color: var(--border-subtle) !important;
+}
+
+html:not(.dark) .bg-\[\#111726\],
+html:not(.dark) .bg-\[\#111726\]\/80,
+html:not(.dark) .bg-slate-900,
+html:not(.dark) .bg-slate-900\/90 {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border-main) !important;
+    box-shadow: var(--shadow-card);
+}
+
+html:not(.dark) .bg-\[\#090d16\],
+html:not(.dark) .bg-\[\#090d16\]\/70,
+html:not(.dark) .bg-slate-800,
+html:not(.dark) .bg-slate-800\/60 {
+    background-color: var(--bg-inset) !important;
+    border-color: #DDD3BD !important;
+    color: #1E293B !important;
+}
+
+html:not(.dark) .border-slate-800,
+html:not(.dark) .border-slate-800\/80,
+html:not(.dark) .border-slate-800\/60,
+html:not(.dark) .border-slate-700 {
+    border-color: var(--border-main) !important;
+}
+
+html:not(.dark) .text-white {
+    color: var(--text-primary) !important;
+}
+
+html:not(.dark) .text-slate-200,
+html:not(.dark) .text-slate-300 {
+    color: var(--text-secondary) !important;
+}
+
+html:not(.dark) .text-slate-400,
+html:not(.dark) .text-slate-500 {
+    color: var(--text-muted) !important;
+}
+
+html:not(.dark) h1 span.bg-clip-text {
+    background-image: linear-gradient(to right, #4338ca, #6366f1, #312e81) !important;
+}
+
+html:not(.dark) .border-\[\#111726\] {
+    border-color: var(--bg-card) !important;
+}
+
+html:not(.dark) .bg-indigo-600,
+html:not(.dark) .bg-indigo-600 span,
+html:not(.dark) .bg-indigo-600 i,
+html:not(.dark) .bg-indigo-600\/90,
+html:not(.dark) .bg-purple-600\/90,
+html:not(.dark) .bg-emerald-600\/90 {
+    color: #ffffff !important;
+}
+
+html:not(.dark) .hover\:border-indigo-500\/40:hover,
+html:not(.dark) .hover\:border-indigo-500\/50:hover {
+    border-color: rgba(99, 102, 241, 0.55) !important;
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.08) !important;
+}
+
+html:not(.dark) .hover\:border-purple-500\/40:hover {
+    border-color: rgba(168, 85, 247, 0.55) !important;
+    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.08) !important;
+}
+
+html:not(.dark) .hover\:border-teal-500\/40:hover {
+    border-color: rgba(20, 184, 166, 0.55) !important;
+    box-shadow: 0 6px 20px rgba(20, 184, 166, 0.08) !important;
+}
+
+html:not(.dark) .hover\:border-emerald-500\/40:hover {
+    border-color: rgba(16, 185, 129, 0.55) !important;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.08) !important;
+}
+
+html:not(.dark) .hover\:border-indigo-500:hover {
+    border-color: #4f46e5 !important;
+    box-shadow: 0 6px 18px rgba(79, 70, 229, 0.12) !important;
+}
+
+html:not(.dark) .hover\:text-indigo-400:hover {
+    color: #4f46e5 !important;
+}
+
+html:not(.dark) nav .nav-btn:not(.bg-indigo-600):hover,
+html:not(.dark) .hover\:text-white:hover {
+    color: #4f46e5 !important;
+    background-color: rgba(79, 70, 229, 0.08) !important;
+}
+
+html:not(.dark) .group:hover .group-hover\:text-indigo-400 {
+    color: #4f46e5 !important;
+}
+
+html:not(.dark) .hover\:bg-slate-700:hover,
+html:not(.dark) .hover\:bg-slate-800:hover {
+    background-color: #E8E0CE !important;
+    color: var(--text-primary) !important;
+}
+
+/* =========================================================================
+   3. COMPOSANTS & ANIMATIONS DE SECTIONS
+   ========================================================================= */
+.nav-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #94a3b8;
+    transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+    color: #ffffff;
+}
+
+.nav-btn.active {
+    background-color: #4f46e5;
+    color: #ffffff;
+    box-shadow: 0 4px 14px 0 rgba(79, 70, 229, 0.4);
+}
+
+.tech-tag {
+    padding: 0.25rem 0.625rem;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    background-color: rgba(30, 41, 59, 0.8);
+    color: #818cf8;
+    border: 1px solid rgba(129, 140, 248, 0.2);
+}
+
+.project-filter-btn {
+    padding: 0.375rem 0.875rem;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background-color: #111726;
+    color: #94a3b8;
+    border: 1px solid #1e293b;
+    transition: all 0.2s ease;
+}
+
+.project-filter-btn.active,
+.project-filter-btn:hover {
+    background-color: #4f46e5;
+    color: #ffffff;
+    border-color: #4f46e5;
+}
+
+.tab-content.active {
+    animation: fadeSlideUp 0.25s ease-out forwards;
+}
+
+.tab-content.active.slide-forward {
+    animation: slideFromRight 0.25s ease-out forwards;
+}
+
+.tab-content.active.slide-backward {
+    animation: slideFromLeft 0.25s ease-out forwards;
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideFromRight {
+    from {
+        opacity: 0;
+        transform: translateX(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =========================================================================
+   4. POINTS D'INDICATION DE SECTION EN BAS DE PAGE (DANS LE FOOTER)
+   ========================================================================= */
+#page-dots {
+    position: static;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    background-color: rgba(17, 23, 38, 0.82);
+    border-color: rgba(148, 163, 184, 0.18);
+}
+
+html:not(.dark) #page-dots {
+    background-color: #FFFDF9 !important;
+    border-color: #E2D9C5 !important;
+    box-shadow: 0 2px 10px rgba(20, 27, 45, 0.06);
+}
+
+.page-dot {
+    width: 9px;
+    height: 9px;
+    min-width: 9px;
+    min-height: 9px;
+    border-radius: 9999px;
+    background-color: #64748b;
+    opacity: 0.65;
+    border: none;
+    padding: 0;
+    transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease, opacity 0.22s ease;
+    cursor: pointer;
+}
+
+.page-dot:hover {
+    opacity: 1;
+    transform: scale(1.18);
+    background-color: #94a3b8;
+}
+
+.page-dot.is-active {
+    width: 12px;
+    height: 12px;
+    min-width: 12px;
+    min-height: 12px;
+    opacity: 1 !important;
+    background-color: #818cf8 !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.28), 0 0 12px rgba(129, 140, 248, 0.8) !important;
+}
+
+html:not(.dark) .page-dot {
+    background-color: #cbd5e1 !important;
+    opacity: 0.9 !important;
+}
+
+html:not(.dark) .page-dot:hover {
+    background-color: #64748b !important;
+    opacity: 1 !important;
+}
+
+html:not(.dark) .page-dot.is-active {
+    background-color: #4f46e5 !important;
+    opacity: 1 !important;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2), 0 0 10px rgba(79, 70, 229, 0.4) !important;
+}
