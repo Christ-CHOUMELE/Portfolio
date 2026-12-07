@@ -11,13 +11,13 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Christ CHOUMELE | Portfolio Élève-Ingénieur</title>
+    <title>Christ CHOUMELE | Portfolio Élève-Ingénieur Informatique</title>
 
     <!-- 1. Vérification Google Search Console -->
     <meta name="google-site-verification" content="8Pk2FXi9Lk6-iyFVRROHexnFG4cJXT9FLj3Irv5KH90">
 
     <!-- 2. Balises SEO -->
-    <meta name="description" content="Portfolio de Christ CHOUMELE, Élève-Ingénieur Informatique au CESI Lyon (Villeurbanne). Projets en développement logiciel, web, bases de données et réseaux. Recherche de stage et alternance.">
+    <meta name="description" content="Portfolio de Christ victorin CHOUMELE TEMATIO, Élève-Ingénieur Informatique au CESI Lyon (Villeurbanne).Découvrez mes Projets en développement logiciel, web, bases de données, IA et réseaux. Recherche de stage et alternance.">
     <meta name="keywords" content="Christ CHOUMELE, Christ Victorin CHOUMELE TEMATIO, Portfolio, Élève-Ingénieur Informatique, étudiant ingénieurie, CESI Lyon, Villeurbanne, Développement Web, Python, Java, SQL, Réseaux, Stage, Alternance">
     <meta name="author" content="Christ Victorin CHOUMELE TEMATIO">
     <meta name="robots" content="index, follow">
@@ -73,16 +73,64 @@
         }
     </script>
 
-    <!-- 8. Données structurées JSON-LD (WebSite) -->
+    
+    <!-- 8. Données structurées JSON-LD (WebSite + Person) -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Portfolio Christ CHOUMELE",
-      "alternateName": "Christ CHOUMELE",
-      "url": "https://christ-choumele.github.io/Portfolio/"
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+        "@type": "WebSite",
+        "@id": "https://christ-choumele.github.io/Portfolio/#website",
+        "name": "Portfolio Christ V. CHOUMELE",
+        "alternateName": [
+            "Christ V. CHOUMELE",
+            "Christ Victorin CHOUMELE TEMATIO"
+        ],
+        "url": "https://christ-choumele.github.io/Portfolio/",
+        "inLanguage": "fr-FR",
+        "about": {
+            "@id": "https://christ-choumele.github.io/Portfolio/#person"
+        }
+        },
+        {
+        "@type": "Person",
+        "@id": "https://christ-choumele.github.io/Portfolio/#person",
+        "name": "Christ Victorin CHOUMELE TEMATIO",
+        "alternateName": [
+            "Christ Choumele",
+            "Christ V. Choumele",
+            "Christ CHOUMELE",
+            "CHOUMELE Victorin",
+            "CHOUMELE TEMATIO"
+        ],
+        "url": "https://christ-choumele.github.io/Portfolio/",
+        "jobTitle": "Étudiant en cycle préparatoire intégré en informatique",
+        "affiliation": {
+            "@type": "EducationalOrganization",
+            "name": "CESI"
+        },
+        "sameAs": [
+            "https://github.com/Christ-CHOUMELE/",
+            "https://www.linkedin.com/in/christ-choumele-b6445b38a/"
+        ],
+        "knowsAbout": [
+            "Développement logiciel",
+            "Développement Web",
+            "Python",
+            "C et C++",
+            "Java",
+            "Bases de données SQL",
+            "Intelligence artificielle",
+            "Data",
+            "Administration Linux et réseaux"
+        ]
+        }
+    ]
     }
     </script>
+
+
 </head>
 <body class="bg-[#090d16] text-slate-200 font-sans antialiased min-h-screen flex flex-col justify-between">
 
@@ -99,7 +147,7 @@
                 </div>
                 <div class="flex flex-col">
                     <span class="font-bold text-white tracking-tight text-base sm:text-lg whitespace-nowrap">
-                        Christ <span class="text-indigo-400">CHOUMELE</span>
+                        Christ Victorin <span class="text-indigo-400">CHOUMELE TEMATIO</span>
                     </span>
                     <span class="text-[11px] sm:text-xs text-slate-400 font-mono whitespace-nowrap">
                         Élève-Ingénieur Informatique à CESI
@@ -195,8 +243,8 @@
                     <div class="space-y-1">
                         <span class="text-slate-400 text-lg font-medium">Bonjour, je suis</span>
                         <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-none">
-                            Christ  Victorin<br>
-                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-300 to-indigo-200">CHOUMELE  TEMATIO</span>
+                            Christ V.<br>
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-300 to-indigo-200">CHOUMELE </span>
                         </h1>
                     </div>
 
